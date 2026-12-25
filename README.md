@@ -1,8 +1,8 @@
 <div align="center">
 
-# Veridian Logistics: Security Controls Audit
+# Veridian Logistics: Network & Access Audit
 
-**A security controls audit of a UK logistics company across six distribution centres, assessed against the NIST CSF using an OSI-layer segmentation review**
+**Checking how the network, guest Wi-Fi and supplier VPN were set up across six distribution centres of a fictional UK logistics company, using the OSI model and NIST CSF**
 
 ![Framework](https://img.shields.io/badge/Framework-NIST_CSF-A22846?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![Review](https://img.shields.io/badge/Review-Network_Segmentation-1E90FF?style=for-the-badge&logo=cisco&logoColor=white)
@@ -68,6 +68,12 @@ The audit was commissioned after a minor incident in which **a guest device on w
 ## Outcome
 
 Findings were presented to the IT Director and Operations leadership. A phased remediation plan was approved: VLAN re-segmentation of the two highest-risk sites within one quarter, with vendor access restrictions implemented immediately as a quick win.
+
+---
+
+## How This Relates to IT Support
+
+It uses the networking a support role touches: VLANs, subnets, guest Wi-Fi and VPN access. It also involved talking to local IT leads, testing connections between networks and turning the results into fixes people could act on.
 
 ---
 
